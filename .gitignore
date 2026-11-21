@@ -1,0 +1,14 @@
+# Android / build
+local.properties
+.gradle/
+build/
+
+# Signing
+*.keystore
+*.jks
+
+# Editor / OS noise
+.DS_Store
+*.iml
+.idea/
+*.log
