@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Anki Audio First</string>
+
+    <!-- M0 verification screen -->
+    <string name="btn_check_ankidroid">Check AnkiDroid</string>
+    <string name="btn_query_card">Query Due Card</string>
+    <string name="btn_write_ease">Write Ease (Good)</string>
+    <string name="label_status">Status:</string>
+    <string name="status_idle">Idle</string>
+    <string name="label_output">Output:</string>
+    <string name="msg_no_ankidroid">AnkiDroid not installed or permission not granted.</string>
+    <string name="msg_permission_denied">AnkiDroid permission denied. Grant it in Settings.</string>
+    <string name="msg_roundtrip_ok">Round-trip OK. Check AnkiDroid UI for updated due date.</string>
+    <string name="msg_roundtrip_fail">Round-trip failed. See logcat.</string>
+
+    <!-- Review screen (M1) -->
+    <string name="btn_start_review">Start Review</string>
+    <string name="btn_start_audio">Start Audio Review (screen off, volume keys)</string>
+    <string name="btn_show_answer">Show Answer</string>
+    <string name="btn_again">Again</string>
+    <string name="btn_hard">Hard</string>
+    <string name="btn_good">Good</string>
+    <string name="btn_easy">Easy</string>
+    <string name="msg_no_due_cards">No due cards — your deck is up to date.</string>
+</resources>

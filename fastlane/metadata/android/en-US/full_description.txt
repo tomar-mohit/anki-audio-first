@@ -1,0 +1,11 @@
+Anki Audio First turns your AnkiDroid decks into a hands-free audio review loop.
+
+Features:
+- Reads due cards from AnkiDroid via the official ContentProvider
+- Speaks the question aloud through Android TextToSpeech (HTML/cloze/media refs sanitized)
+- Listens via SpeechRecognizer for your spoken answer, then for a rating command ("again", "hard", "good", "easy", or "stop")
+- Writes the chosen ease back through AnkiDroid's scheduler
+- Skips/buries cards hands-free via volume rocker or voice command
+- Runs as a foreground service with screen-off operation
+
+Privacy-first: no analytics, no tracking, no data collection. Reviews run against your local AnkiDroid database.

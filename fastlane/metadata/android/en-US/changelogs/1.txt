@@ -1,0 +1,6 @@
+Initial release.
+- TTS question + answer playback through Android TextToSpeech
+- Speech-to-text answer listening with voice rating commands
+- AnkiDroid ease write-back via ContentProvider
+- Foreground service with screen-off volume-rocker control
+- Custom launcher icon and F-Droid metadata
