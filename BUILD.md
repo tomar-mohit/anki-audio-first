@@ -8,14 +8,14 @@
 - Gradle wrapper: 8.13 (included).
 - JDK: Android Studio's bundled JBR.
 
-A Pixel_7 AVD (api-33) is configured at `%USERPROFILE%\Android\avd\Pixel_7.avd`.
+A Pixel_7 AVD (api-33) is configured at `D:\Android\avd\Pixel_7.avd`.
 
 ## SDK location
 
 Create a `local.properties` file in the project root pointing at the SDK:
 
 ```
-sdk.dir=<android-sdk-path>
+sdk.dir=D:\\Android\\SDK
 ```
 
 ## Dependencies that need verification
@@ -87,7 +87,7 @@ The Pixel_7 AVD targets android-33. Launch it from Android Studio's Device
 Manager or via the emulator command line:
 
 ```powershell
-%USERPROFILE%\Android\SDK\emulator\emulator.exe -avd Pixel_7
+D:\Android\SDK\emulator\emulator.exe -avd Pixel_7
 ```
 
 ## License
