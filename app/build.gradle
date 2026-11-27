@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace 'com.ankiaudiofirst.app'
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId 'com.ankiaudiofirst.app'
         minSdk 24
-        targetSdk 35
+        targetSdk 36
         versionCode 1
         versionName '1.0'
     }
@@ -39,7 +39,7 @@ android {
 dependencies {
     implementation 'androidx.appcompat:appcompat:1.6.1'
     implementation 'com.google.android.material:material:1.11.0'
-    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.22"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:2.2.0"
 
     // TODO: Add AnkiDroid ContentProvider API via JitPack once correct
     // coordinates are confirmed against AnkiDroid's docs.
