@@ -3,9 +3,9 @@
 ## Prerequisites
 
 - Android Studio (or command-line SDK tools) with the Android SDK installed.
-- This project targets **compileSdk 36**, **minSdk 24**, **targetSdk 36**.
+- This project targets **compileSdk 36.1**, **minSdk 24**, **targetSdk 36**.
 - Build tools: 36.1.0 (also 34.0.0 and 37.0.0 are installed).
-- Gradle wrapper: 8.11.1 (included).
+- Gradle wrapper: 8.13 (included).
 - JDK: Android Studio's bundled JBR.
 
 A Pixel_7 AVD (api-33) is configured at `%USERPROFILE%\Android\avd\Pixel_7.avd`.
