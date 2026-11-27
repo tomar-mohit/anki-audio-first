@@ -57,7 +57,7 @@ will work on a real device.
 Then launch the app from the launcher, or via adb:
 
 ```powershell
-adb shell am start -n com.example.ankiaudiofirst/.ui.MainActivity
+adb shell am start -n com.ankiaudiofirst.app/.ui.MainActivity
 ```
 
 ## M0 verification steps (per README §3.5)

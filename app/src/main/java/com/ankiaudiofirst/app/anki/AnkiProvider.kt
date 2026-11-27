@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.anki
+package com.ankiaudiofirst.app.anki
 
 import android.content.ContentValues
 import android.content.Context

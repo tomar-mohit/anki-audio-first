@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.voice
+package com.ankiaudiofirst.app.voice
 
 /**
  * Minimal HTML / cloze sanitizer for Anki card text.

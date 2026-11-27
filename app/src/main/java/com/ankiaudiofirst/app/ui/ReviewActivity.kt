@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.ui
+package com.ankiaudiofirst.app.ui
 
 import android.os.Bundle
 import android.os.Handler
@@ -9,10 +9,10 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.ankiaudiofirst.anki.AnkiContract
-import com.example.ankiaudiofirst.anki.AnkiProvider
-import com.example.ankiaudiofirst.voice.HtmlSanitizer
-import com.example.ankiaudiofirst.voice.TtsController
+import com.ankiaudiofirst.app.anki.AnkiContract
+import com.ankiaudiofirst.app.anki.AnkiProvider
+import com.ankiaudiofirst.app.voice.HtmlSanitizer
+import com.ankiaudiofirst.app.voice.TtsController
 
 /**
  * M1+M2 — Manual review loop with TTS.

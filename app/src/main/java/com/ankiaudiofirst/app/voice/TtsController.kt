@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.voice
+package com.ankiaudiofirst.app.voice
 
 import android.content.Context
 import android.speech.tts.TextToSpeech

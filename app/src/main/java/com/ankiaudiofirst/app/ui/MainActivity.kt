@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.ui
+package com.ankiaudiofirst.app.ui
 
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -13,10 +13,10 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-import com.example.ankiaudiofirst.R
-import com.example.ankiaudiofirst.anki.AnkiContract
-import com.example.ankiaudiofirst.anki.AnkiProvider
-import com.example.ankiaudiofirst.service.ReviewService
+import com.ankiaudiofirst.app.R
+import com.ankiaudiofirst.app.anki.AnkiContract
+import com.ankiaudiofirst.app.anki.AnkiProvider
+import com.ankiaudiofirst.app.service.ReviewService
 
 /**
  * M0 — Provider round-trip verification activity (no UI polish, no voice).

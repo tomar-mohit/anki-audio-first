@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.service
+package com.ankiaudiofirst.app.service
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -22,12 +22,12 @@ import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
 import android.util.Log
 import android.widget.Toast
-import com.example.ankiaudiofirst.R
-import com.example.ankiaudiofirst.anki.AnkiContract
-import com.example.ankiaudiofirst.anki.AnkiProvider
-import com.example.ankiaudiofirst.ui.MainActivity
-import com.example.ankiaudiofirst.voice.HtmlSanitizer
-import com.example.ankiaudiofirst.voice.TtsController
+import com.ankiaudiofirst.app.R
+import com.ankiaudiofirst.app.anki.AnkiContract
+import com.ankiaudiofirst.app.anki.AnkiProvider
+import com.ankiaudiofirst.app.ui.MainActivity
+import com.ankiaudiofirst.app.voice.HtmlSanitizer
+import com.ankiaudiofirst.app.voice.TtsController
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
@@ -55,8 +55,8 @@ class ReviewService : Service() {
 
     companion object {
         const val TAG = "ReviewService"
-        const val ACTION_START = "com.example.ankiaudiofirst.action.START_REVIEW"
-        const val ACTION_STOP = "com.example.ankiaudiofirst.action.STOP_REVIEW"
+        const val ACTION_START = "com.ankiaudiofirst.app.action.START_REVIEW"
+        const val ACTION_STOP = "com.ankiaudiofirst.app.action.STOP_REVIEW"
         private const val CHANNEL_ID = "anki_audio_review"
         private const val NOTIFICATION_ID = 42
 

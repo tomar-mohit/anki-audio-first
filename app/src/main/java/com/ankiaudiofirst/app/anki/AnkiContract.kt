@@ -1,4 +1,4 @@
-package com.example.ankiaudiofirst.anki
+package com.ankiaudiofirst.app.anki
 
 /**
  * Constants for AnkiDroid's FlashCardsContract ContentProvider.

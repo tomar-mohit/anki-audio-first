@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.ankiaudiofirst'
+    namespace 'com.ankiaudiofirst.app'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.example.ankiaudiofirst'
+        applicationId 'com.ankiaudiofirst.app'
         minSdk 24
         targetSdk 35
         versionCode 1
