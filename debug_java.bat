@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set JAVA_HOME=C:\Users\hp\AppData\Local\Temp\opencode\jdk
+set JAVA_HOME=%USERPROFILE%\AppData\Local\Android\Sdk\jbr
 echo [JAVA_HOME='%JAVA_HOME%']
 set JAVA_EXE=%JAVA_HOME%\bin\java.exe
 echo [JAVA_EXE='%JAVA_EXE%']

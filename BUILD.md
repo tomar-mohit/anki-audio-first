@@ -6,16 +6,16 @@
 - This project targets **compileSdk 36**, **minSdk 24**, **targetSdk 36**.
 - Build tools: 36.1.0 (also 34.0.0 and 37.0.0 are installed).
 - Gradle wrapper: 8.11.1 (included).
-- JDK: Android Studio's bundled JBR at `C:\Program Files\Android\Android Studio\jbr`.
+- JDK: Android Studio's bundled JBR.
 
-A Pixel_7 AVD (api-33) is configured at `D:\Android\avd\Pixel_7.avd`.
+A Pixel_7 AVD (api-33) is configured at `%USERPROFILE%\Android\avd\Pixel_7.avd`.
 
 ## SDK location
 
 Create a `local.properties` file in the project root pointing at the SDK:
 
 ```
-sdk.dir=D:\\Android\\SDK
+sdk.dir=<android-sdk-path>
 ```
 
 ## Dependencies that need verification
@@ -87,7 +87,7 @@ The Pixel_7 AVD targets android-33. Launch it from Android Studio's Device
 Manager or via the emulator command line:
 
 ```powershell
-D:\Android\SDK\emulator\emulator.exe -avd Pixel_7
+%USERPROFILE%\Android\SDK\emulator\emulator.exe -avd Pixel_7
 ```
 
 ## License
